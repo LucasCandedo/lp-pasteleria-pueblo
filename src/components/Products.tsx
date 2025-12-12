@@ -34,7 +34,7 @@ export const Productos = () => {
     const list = document.querySelector(".products-list") as HTMLElement | null;
     if (!list) return;
 
-    const scrollAmount = list.clientWidth / 3;
+    const scrollAmount = list.clientWidth;
     list.scrollBy({ left: -scrollAmount, behavior: "smooth" });
   };
 
@@ -42,7 +42,7 @@ export const Productos = () => {
     const list = document.querySelector(".products-list") as HTMLElement | null;
     if (!list) return;
 
-    const scrollAmount = list.clientWidth / 3;
+    const scrollAmount = list.clientWidth;
     list.scrollBy({ left: scrollAmount, behavior: "smooth" });
   };
 

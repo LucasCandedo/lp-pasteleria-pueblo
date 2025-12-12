@@ -80,6 +80,10 @@
 }
 
 @media (max-width: 768px) {
+    .menu-button {
+        text-wrap: nowrap;
+    }
+
     .menu-link {
         display: none;
     }
