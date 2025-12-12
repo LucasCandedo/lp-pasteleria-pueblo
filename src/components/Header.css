@@ -38,6 +38,10 @@
     text-decoration: none;
 }
 
+.logo-image {
+    object-fit: contain;
+}
+
 .logo-text {
     align-self: center;
     font-size: 1.1rem;
