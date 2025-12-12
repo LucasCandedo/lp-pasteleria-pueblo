@@ -1,0 +1,33 @@
+:root {
+  background-color: var(--bg-primary);
+
+  --text-primary: #fff;
+  --text-secondary: #ccc;
+
+  --menu-primary: #2C4823;
+
+  --bg-primary: #1A2C15;
+  --bg-secondary: #23381d;
+  --bg-tertiary: #2C4823;
+
+  --accent-color: #46EC13;
+  --accent-text-color: #142210;
+
+  --button-hover-opacity: 0.6;
+
+  --arrow-border: #686868;
+
+  --bg-price : #000000b7;
+
+  font-family: "Manrope", sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  scroll-behavior: smooth;
+}
